@@ -75,3 +75,8 @@ Version 11 adds the five **Opportunity cards** (Fleet screen), an Exclusive Cont
 ## Version 17 (24 Nov 2026)
 - **Route map:** the Flight calculator (charter and reposition) and the Connecting calculator now draw the route on the island map: Departure (green), hubs (gold), Arrival (red), the leg distances, and the Cloud.
 - **Range warning and hub choice:** if the plane cannot fly the trip non-stop (distance, including any detour round the Cloud, is more than its Range), the app warns the player and asks them to choose a hub. Only hubs the plane can land at and reach are offered, with their distances; a ✓ marks hubs from which the Arrival is in Range. Add more hubs if needed, undo, or tap **Suggested** for the cheapest route. The app says if a cheaper route exists.
+
+## Version 18 (25 Dec 2026)
+- **Scan to join:** the invite panel (start page, Game Code page and Turn page > Invite players) shows a QR code. Scanning it with a phone's camera opens the app already in the game, on the same turn, step, Cloud position and Advanced Options setting; the player only chooses an airline. Tap the QR code to fill the screen (for example on an iPad for the whole table). Before a game is started, the QR code just opens the app.
+- Any player's device can show the QR code. It is drawn on the device, so showing it works offline; the scanning phone needs the internet if it has never opened the app.
+- A device already in another game is asked before it switches. The Game Code still works as before.
