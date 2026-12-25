@@ -28,7 +28,7 @@ The rule book can also be read page by page in the app (Rules tab), with a downl
 - **Reposition calculator:** route and expense only.
 - **Connecting flight:** lists every connecting airport where both planes can land, cheapest first, and applies the Impossible Direct rule (Charter Distance = distance actually flown).
 - **Fleet:** record the planes on your three Tarmac cards, see your maintenance bill, and review the last 20 calculations.
-- **Rule book:** the full illustrated rule book, page by page.
+- **Rules:** the full rules as one scrolling page made for phones, with a section picker, search and text size. The illustrated rule book is linked as a PDF.
 
 The app keeps no money totals. Game data is stored on each device only.
 
@@ -80,3 +80,9 @@ Version 11 adds the five **Opportunity cards** (Fleet screen), an Exclusive Cont
 - **Scan to join:** the invite panel (start page, Game Code page and Turn page > Invite players) shows a QR code. Scanning it with a phone's camera opens the app already in the game, on the same turn, step, Cloud position and Advanced Options setting; the player only chooses an airline. Tap the QR code to fill the screen (for example on an iPad for the whole table). Before a game is started, the QR code just opens the app.
 - Any player's device can show the QR code. It is drawn on the device, so showing it works offline; the scanning phone needs the internet if it has never opened the app.
 - A device already in another game is asked before it switches. The Game Code still works as before.
+
+## Version 19 (25 Dec 2026)
+- **Rules made for phones:** the Rules tab is now real text on one scrolling page instead of pictures of the book's pages. The bar at the top always shows the section you are in; tap it to jump to any section by name.
+- **Search** (magnifying glass) finds a word anywhere in the rules and jumps to it. **Text size** is at the bottom of the section list.
+- **Rules for Step X** button on the Turn page opens the rules for that step. The Rules tab reopens where you left it.
+- Each plane, Headline and Opportunity card is listed with its picture. The page pictures are gone, so the app is about 1 MB smaller; the printable PDF is unchanged.
